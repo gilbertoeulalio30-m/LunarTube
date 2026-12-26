@@ -72,7 +72,7 @@ class MainActivity : AppCompatActivity() {
                 visibility: hidden !important;
             }
         """.trimIndent()
-        webView.evaluateJavascript("javascript:(function(){var s=document.createElement('style');s.innerHTML=$$css;document.head.appendChild(s);})();", null)
+        webView.evaluateJavascript("javascript:(function(){var s=document.createElement('style');s.innerHTML=`$css`;document.head.appendChild(s);})();", null)
     }
 
     private fun injectDownloadHooks() {
